@@ -1,0 +1,7 @@
+# Versions validated with Python 3.12 (direct dependencies, not a transitive lock).
+# CPU-only PyTorch wheels are served by the extra index below.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+numpy==2.5.5
+matplotlib==3.11.2
+pytest==9.2.0
