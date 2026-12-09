@@ -1,0 +1,36 @@
+cpu-inference-latency-vs-macs
+Copyright (c) 2026 Mehdi Bouama, released under the MIT License (see LICENSE).
+
+Original work
+-------------
+All code in src/, scripts/ and tests/, the documentation, the figures in assets/, and the latency
+snapshot data/latency_measurements.csv (with data/measurement_environment.json) are original and
+covered by the MIT License. The two model families are generic, textbook-sized classifiers
+re-implemented from scratch in src/cpu_latency/architectures.py.
+
+Data provenance
+---------------
+data/accuracy_runs.csv
+  Parameter counts, MAC counts and float / post-training INT8 test accuracies of nine models
+  trained on Fashion-MNIST and CIFAR-10 and quantized with the Vitis AI 3.5 PyTorch toolchain.
+  The training and quantization runs were executed outside this repository: only their measured
+  results are included, as numbers. No code, model weights, compiled model or other artefact of
+  that toolchain, or of the training scripts used, is redistributed. This file is a record of
+  measurements; it is released with the repository's MIT License.
+
+Datasets (not redistributed)
+----------------------------
+  Fashion-MNIST   Zalando Research, MIT License.
+                  Xiao, Rasul and Vollgraf, "Fashion-MNIST: a Novel Image Dataset for
+                  Benchmarking Machine Learning Algorithms", arXiv:1708.07747, 2017.
+  CIFAR-10        Krizhevsky and Hinton, "Learning Multiple Layers of Features from Tiny
+                  Images", 2009. No formal licence is attached to the dataset; cited as requested
+                  by its authors.
+  Only the input shapes (1 x 28 x 28 and 3 x 32 x 32) are used by the code in this repository.
+
+Third-party software (not redistributed; installed from requirements.txt)
+-------------------------------------------------------------------------
+  PyTorch 2.15.0   BSD-3-Clause
+  NumPy 2.5.5      BSD-3-Clause
+  Matplotlib 3.11.2  Matplotlib License (PSF-based)
+  pytest 9.2.0     MIT
