@@ -4,12 +4,19 @@ PYTHON ?= python3
 export PYTHONPATH := $(CURDIR)/src
 export MPLCONFIGDIR := $(CURDIR)/.mplconfig
 
-.PHONY: all test bench clean
+.PHONY: all test bench figures clean
 
-all: test
+all: test figures
 
 test:
 	$(PYTHON) -m pytest -q
+
+# Showcase figures in assets/ from a latency snapshot (default: the committed data/).
+# After make bench: make figures DATA=results ASSETS=results/assets
+DATA ?= data
+ASSETS ?= assets
+figures:
+	$(PYTHON) scripts/run_benchmark.py figures --data $(DATA) --assets $(ASSETS)
 
 # Re-measure CPU latency into results/ (ignored by Git). Takes a few minutes.
 bench:

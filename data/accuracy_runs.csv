@@ -1,0 +1,10 @@
+run,dataset,kind,width,epochs,n_parameters,n_macs,final_val_acc,float_test_acc,ptq_test_acc
+fashion-mnist-mlp-w1-2ep,fashion-mnist,mlp,1,2,50890,50816,0.8430,0.8367,0.8351
+fashion-mnist-mlp-w2-2ep,fashion-mnist,mlp,2,2,101770,101632,0.8570,0.8501,0.8510
+fashion-mnist-cnn-w1-2ep,fashion-mnist,cnn,1,2,52138,333056,0.8717,0.8659,0.8656
+fashion-mnist-cnn-w2-1ep,fashion-mnist,cnn,2,1,206922,1218048,0.8758,0.8682,0.8691
+fashion-mnist-cnn-w2-2ep,fashion-mnist,cnn,2,2,206922,1218048,0.8932,0.8848,0.8844
+fashion-mnist-cnn-w2-3ep,fashion-mnist,cnn,2,3,206922,1218048,0.8957,0.8924,0.8901
+fashion-mnist-cnn-w2-5ep,fashion-mnist,cnn,2,5,206922,1218048,0.9017,0.8965,0.8976
+cifar10-cnn-w1-2ep,cifar10,cnn,1,2,67642,582272,0.5086,0.5053,0.5047
+cifar10-cnn-w2-2ep,cifar10,cnn,2,2,268650,1885440,0.5528,0.5616,0.5570

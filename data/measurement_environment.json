@@ -1,0 +1,12 @@
+{
+  "torch": "2.15.0+cpu",
+  "python": "3.12.3",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-1335U",
+  "logical_cpus": 12,
+  "torch_threads": 1,
+  "torch_interop_threads": 1,
+  "loadavg_1min_at_start": 2.28466796875,
+  "dtype": "float32",
+  "timer": "time.perf_counter_ns",
+  "date_utc": "2026-12-09"
+}
