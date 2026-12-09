@@ -4,12 +4,16 @@ PYTHON ?= python3
 export PYTHONPATH := $(CURDIR)/src
 export MPLCONFIGDIR := $(CURDIR)/.mplconfig
 
-.PHONY: all test clean
+.PHONY: all test bench clean
 
 all: test
 
 test:
 	$(PYTHON) -m pytest -q
+
+# Re-measure CPU latency into results/ (ignored by Git). Takes a few minutes.
+bench:
+	$(PYTHON) scripts/run_benchmark.py bench --out results
 
 clean:
 	rm -rf results .pytest_cache .mplconfig
